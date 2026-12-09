@@ -57,7 +57,7 @@
     "package": "npm run compile && vsce package --no-dependencies"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^20.11.0",
